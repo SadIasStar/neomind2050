@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NeoMind 2050 | Future of AI</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#07121f;
+      color:white;
+      line-height:1.6;
+    }
+
+    /* NAVBAR */
+    nav{
+      position:fixed;
+      width:100%;
+      top:0;
+      z-index:1000;
+      background:rgba(0,0,0,0.7);
+      backdrop-filter:blur(10px);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 50px;
+    }
+
+    nav h1{
+      color:#00eaff;
+      letter-spacing:2px;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#00eaff;
+    }
+
+    /* HERO */
+    header{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+      url('https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    header h2{
+      font-size:4rem;
+      color:#00eaff;
+      margin-bottom:20px;
+    }
+
+    header p{
+      max-width:800px;
+      font-size:1.3rem;
+      color:#ddd;
+    }
+
+    .btn{
+      margin-top:30px;
+      display:inline-block;
+      padding:14px 28px;
+      background:#00eaff;
+      color:black;
+      text-decoration:none;
+      border-radius:30px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:white;
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:90px 10%;
+    }
+
+    .title{
+      text-align:center;
+      font-size:2.7rem;
+      color:#00eaff;
+      margin-bottom:50px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#102033;
+      padding:25px;
+      border-radius:15px;
+      transition:0.4s;
+      border:1px solid rgba(255,255,255,0.08);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 25px rgba(0,234,255,0.4);
+    }
+
+    .card h3{
+      color:#00eaff;
+      margin-bottom:15px;
+    }
+
+    /* IMAGE GALLERY */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:15px;
+      transition:0.4s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.03);
+    }
+
+    /* VIDEO */
+    .video-container{
+      display:flex;
+      justify-content:center;
+    }
+
+    iframe{
+      width:90%;
+      height:500px;
+      border:none;
+      border-radius:20px;
+    }
+
+    /* OPINION */
+    .opinion{
+      background:#0d1827;
+      padding:40px;
+      border-radius:20px;
+      font-size:1.1rem;
+    }
+
+    /* FOOTER */
+    footer{
+      background:#02060d;
+      padding:30px;
+      text-align:center;
+      color:#999;
+    }
+
+    @media(max-width:768px){
+      nav{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      header h2{
+        font-size:2.8rem;
+      }
+
+      iframe{
+        height:300px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h1>NeoMind 2050</h1>
+
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#smartcity">Smart Cities</a></li>
+      <li><a href="#healthcare">Healthcare</a></li>
+      <li><a href="#gadgets">Future Gadgets</a></li>
+      <li><a href="#opinion">Opinion</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME PAGE -->
+  <header>
+    <h2>NeoMind 2050</h2>
+
+    <p>
+      A futuristic journey into the world of Artificial Intelligence in 2050.
+      Discover how AI will transform education, healthcare, smart cities,
+      homes, transportation, and the future technologies that could change humanity forever.
+    </p>
+
+    <a href="#about" class="btn">Explore Future</a>
+  </header>
+
+  <!-- ABOUT AI -->
+  <section id="about">
+    <h2 class="title">Artificial Intelligence in 2050</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Human + AI Collaboration</h3>
+        <p>
+          AI will become a daily assistant helping humans solve complex
+          problems, improve creativity, and automate difficult tasks.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Fully Automated Systems</h3>
+        <p>
+          Self-driving cars, intelligent robots, and smart machines
+          may handle transportation, factories, and public services.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Connected World</h3>
+        <p>
+          AI-powered internet systems and quantum computing will
+          connect billions of devices in real time.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FUTURE EDUCATION -->
+  <section id="education">
+    <h2 class="title">Future Education Ideas</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>AI Personal Tutors</h3>
+        <p>
+          Every student may have an AI tutor that understands
+          their learning speed and teaches in personalized ways.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Virtual Reality Classrooms</h3>
+        <p>
+          Students could explore ancient history, science labs,
+          and even space through immersive VR learning experiences.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Global Learning</h3>
+        <p>
+          AI translation tools will allow students from different
+          countries to learn together without language barriers.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SMART CITY -->
+  <section id="smartcity">
+    <h2 class="title">Smart City Concepts</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Smart Traffic Control</h3>
+        <p>
+          AI systems will reduce traffic jams using real-time
+          monitoring and autonomous transportation.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Green Energy Cities</h3>
+        <p>
+          AI will manage renewable energy sources like solar
+          and wind power efficiently.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Intelligent Security</h3>
+        <p>
+          Smart surveillance and AI emergency systems could improve
+          public safety and disaster response.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HEALTHCARE -->
+  <section id="healthcare">
+    <h2 class="title">AI in Healthcare & Smart Homes</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>AI Doctors</h3>
+        <p>
+          AI could diagnose diseases faster than humans and suggest
+          accurate treatments using patient data analysis.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Robotic Surgery</h3>
+        <p>
+          Advanced robots may perform complex surgeries with
+          greater precision and lower risk.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Smart Homes</h3>
+        <p>
+          Future homes may automatically control lighting,
+          temperature, cooking, and security through AI assistants.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FUTURE GADGETS -->
+  <section id="gadgets">
+    <h2 class="title">Future Gadget Designs</h2>
+
+    <div class="gallery">
+
+      <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?q=80&w=1200&auto=format&fit=crop" alt="AI Glasses">
+
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="Future Robot">
+
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Smart Technology">
+
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section>
+    <h2 class="title">Watch the Future of AI</h2>
+
+    <div class="video-container">
+      <iframe 
+      src="https://www.youtube.com/embed/2ePf9rue1Ao"
+      title="Future of AI"
+      allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <!-- OPINION -->
+  <section id="opinion">
+    <h2 class="title">My Opinion About AI Future</h2>
+
+    <div class="opinion">
+      <p>
+        I believe AI in the future will greatly improve human life by making
+        education smarter, healthcare faster, and cities more efficient.
+        AI can help solve global problems such as climate change,
+        pollution, and diseases. However, humans should use AI responsibly
+        and maintain control over technology. The future should be built
+        on collaboration between humans and AI rather than complete dependence.
+      </p>
+    </div>
+  </section>
+
+  <!-- SOURCES -->
+  <section>
+    <h2 class="title">Sources Used</h2>
+
+    <div class="card">
+      <p>
+        • Images sourced from Unsplash<br>
+        • Video sourced from YouTube<br>
+        • Information inspired by AI, technology, and future innovation articles.<br>
+        • Website design and ideas customized creatively for educational purpose.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2050 NeoMind | Designed for Educational Project on AI Future
+    </p>
+  </footer>
+
+</body>
+</html>
